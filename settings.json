@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "DeltaP4P4.aternos.me",
-    "port": 22136,
+    "ip": "lenok.aternos.host",
+    "port": 23653,
     "version": "1.21.1",
     "try-creative": false
   },
