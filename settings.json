@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "lenok.aternos.host",
+    "ip": "Flick0P.aternos.me",
     "port": 23653,
     "version": "1.21.1",
     "try-creative": false
@@ -27,8 +27,8 @@
       "sneak": true
     },
     "chat-messages": {
-      "enabled": true,
-      "repeat": true,
+      "enabled": false,
+      "repeat": false,
       "repeat-delay": 120,
       "messages": [
         ""
@@ -80,6 +80,6 @@
     }
   },
   "chat": {
-    "respond": true
+    "respond": false
   }
 }
